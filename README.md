@@ -36,4 +36,4 @@ This project predicts the selling price of used cars using Machine Learning algo
 - saved_scaling/
 
 ## Author
-Ajay Gautam
+Ajay Gauttam
